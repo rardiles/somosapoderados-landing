@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://somosapoderados.cl/sitemap.xml
