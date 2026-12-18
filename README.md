@@ -1,5 +1,5 @@
 # Somos Apoderados
 
-Landing "Muy pronto" de somosapoderados.cl, publicada con GitHub Pages desde la rama `main` (raíz).
+Landing de somosapoderados.cl (piloto abierto: enlaza a app.somosapoderados.cl y al curso de prueba), publicada con GitHub Pages desde la rama `main` (raíz).
 
 Contacto: somosapoderados@gmail.com
