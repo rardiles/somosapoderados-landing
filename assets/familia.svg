@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 246 226" fill="none">
+ <defs>
+  <clipPath id="portrait"><path d="M1 0h244v156q-9 70-122 70T1 156Z"/></clipPath>
+ </defs>
+ <g clip-path="url(#portrait)">
+  <!-- Padre -->
+  <path fill="#102e50" d="M116 50Q103 18 131 9q8-12 24-6 21-6 32 14 20 7 10 37l-9 24-66-5Z"/>
+  <path fill="#f8af75" d="m149 67-1 26-20 14 24 28 49-29-22-21-4-44Z"/>
+  <path fill="#d57249" d="M172 69q-3 23-24 26l1-29Z"/>
+  <path fill="#f8af75" d="M122 33q21 0 31-15 4 14 19 17l5 14c16-14 20 12 0 15-6 35-54 35-56-4Z"/>
+  <path fill="#102e50" d="M120 63q5 1 9-3 10-4 18 1 17 7 24-17l-1-11 7 2-1 20c2 27-14 38-35 36-15-1-22-13-21-28Z"/>
+  <path fill="#fff" d="M132 67q9 2 19-1-9 12-19 1Z"/>
+  <g stroke-linecap="round" stroke-width="3" stroke="#102e50">
+   <path d="m126 39 5-1m17 0 7 2m-26 7v3m21-3v3"/>
+   <path stroke="#d57249" stroke-width="2" d="m138 48-3 7 4 1"/>
+  </g>
+  <path fill="#15835e" d="m145 88-34 14-14 132h158l-17-101q-6-26-53-42l-4-9q-22 27-36 6Z"/>
+  <path stroke="#0b694a" stroke-width="3" d="M181 93q-17 20-36 6m69 35-4 52"/>
+  <path fill="#ffffff" opacity=".24" d="m185 125 20 3-3 17-11 5-9-8Z"/>
+  <!-- Madre -->
+  <path fill="#152b49" d="M22 154Q1 143 15 115T27 73c-3-48 62-58 78-21 13 22-3 33 14 57q11 20-10 49Z"/>
+  <path fill="#e89268" d="m52 76-5 41-20 13 44 35 27-33-19-14 1-27Z"/>
+  <path fill="#ba5538" d="M51 84q4 26 28 29V91Z"/>
+  <path fill="#e89268" d="M96 68Q83 64 78 48 68 67 49 68c-14-12-20 11 1 14 5 25 43 33 46-1Z"/>
+  <g stroke-linecap="round" stroke="#152b49" stroke-width="2.6">
+   <path d="m63 70 5-2m16 0 5 1m-23 7v3m20-3v3"/>
+   <path stroke="#ba5538" stroke-width="2" d="m78 76 2 6h-3"/>
+  </g>
+  <path fill="#fff" d="M67 87q6 3 16 0-6 11-16 0Z"/>
+  <circle cx="45" cy="84" r="5" fill="#ffc347"/>
+  <path fill="#ffb932" d="M46 111q14 24 36 4l30 19 5 97H-7l11-73q3-26 29-39Z"/>
+  <path stroke="#e49021" stroke-width="3" d="M40 115q17 30 46 6m-56 36 8 36"/>
+  <path fill="#fff1cb" d="M44 150q-4-8-11-14-7 10 11 14m-2-1q3-12 12-12 3 7-12 12m4 11q4-9 16-10-1 11-16 10"/>
+  <!-- Escolar -->
+  <path fill="#0d294a" d="M91 166q-20-9-8-24-4-14 10-17 0-15 17-14 12-11 26-3 15-5 19 10 20 0 16 19 11 10-2 22l-6 31H88Z"/>
+  <path fill="#ff846a" d="M72 231q-3-47 27-47h50q32-2 35 47Z"/>
+  <path fill="#ffbd89" d="m114 166 1 18-10 8 21 14 18-15-9-9v-21Z"/>
+  <path fill="#dc764b" d="M114 175q4 9 21 11v-14Z"/>
+  <path fill="#ffbd89" d="M97 144q18 0 32-16 8 10 24 12l1 10c11-10 17 9-1 12-5 27-49 28-54 0-16-2-14-22-2-13Z"/>
+  <path stroke="#102e50" stroke-width="3.4" stroke-linecap="round" d="M113 150v3m24-3v3"/>
+  <path fill="#fff" d="M116 164h18q-9 14-18 0Z"/>
+  <path fill="#ff9071" d="M103 158a5 3 0 1 0 10 0 5 3 0 1 0-10 0m34 0a5 3 0 1 0 10 0 5 3 0 1 0-10 0"/>
+  <path fill="#fdfbf5" d="m82 230 8-32 22-13 13 8 13-8 25 14 7 31Z"/>
+  <path fill="#284a78" d="M104 187q-9 22-2 44H88q-7-33 6-41Zm40 0q10 26 3 44h14q9-28-5-40Z"/>
+  <path fill="#d5e6ed" d="m110 186 14 7-7 10-9-13Zm29 0-13 7 7 10 8-13Z"/>
+  <path fill="#f9ac74" d="M179 172c-10 0-21 6-20 12 0 3 4 2 6 2q-5 5 3 7c-3 8 6 7 10 5l9-10Z"/>
+ </g>
+</svg>
