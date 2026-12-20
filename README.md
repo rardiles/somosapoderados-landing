@@ -19,6 +19,12 @@ Los dos botones del piloto llevan a invitaciones reales de grupos de ejemplo. El
 
 Las cuotas mensuales están incluidas en el uso gratuito de la aplicación. Las familias realizan el pago por fuera de la app y lo informan a la directiva para su revisión.
 
+## Aviso de lanzamiento móvil
+
+La sección `#tiendas` aparece debajo de las dos invitaciones. Google Play y App Store se muestran como «Próximamente». El enlace «Avísame cuando esté disponible» abre un borrador dirigido a somosapoderados@gmail.com para que la persona indique si usa Android o iPhone y lo envíe. La gestión de los avisos es manual. La página no guarda direcciones de correo.
+
+Cuando una versión esté publicada, actualiza solo la tienda correspondiente con su enlace verificado y revisa la pregunta frecuente sobre el uso desde el celular.
+
 ## Verificación antes de publicar
 
 1. Revisa los anchos de 320, 390, 768 y 1440 píxeles. Comprueba que las anclas dejen el contenido visible bajo la cabecera.
